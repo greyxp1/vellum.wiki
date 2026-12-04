@@ -3,7 +3,7 @@ Vellum uses the first `vellum/config.toml` it finds, checking these locations in
 1. The directory in `$XDG_CONFIG_HOME` (default `~/.config`).
 2. Each directory in `$XDG_CONFIG_DIRS` (default `/etc/xdg`).
 
-Changes to the active config file reload automatically.
+Vellum automatically reloads the config file when you save changes.
 
 | Option | Default | What it changes |
 | --- | --- | --- |
