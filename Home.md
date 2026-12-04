@@ -1,8 +1,6 @@
-This wiki documents the latest release of Vellum. For `master`, see [docs/](https://github.com/greyxp1/vellum/tree/master/docs).
+## Config file
 
-- [Configuration](./Configuration)
-- [Controls](./Controls)
-- [Global settings](./Global-settings)
-- [Per-tool settings](./Per-tool-settings)
-- [Keybinds](./Keybinds)
-- [Examples](./Examples)
+Vellum uses the first `vellum/config.toml` it finds, checking these locations in order.
+
+1. The directory in `$XDG_CONFIG_HOME` (default `~/.config`).
+2. Each directory in `$XDG_CONFIG_DIRS` (default `/etc/xdg`).
