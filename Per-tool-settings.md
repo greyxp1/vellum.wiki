@@ -18,6 +18,9 @@
 | --- | --- | --- | --- |
 | `primitive` | Required | All | `pen`, `line`, `arrow`, `triangle`, `rectangle`, `ellipse`, `text`, `eraser`, `select` |
 | `size` | Global `stroke_size` or built-in default above | All except `select` | Logical pixels within `size_range`. |
+| `size_range` | Global setting or built-in default above | All except `select` | Override `min`, `max`, or both in logical pixels. Values must be positive and finite, with `min` no greater than `max`. |
+| `steps.size`<br>`steps.opacity`<br>`steps.roundness` | Global settings or built-in defaults above | Primitives supporting the corresponding property | Positive finite scrolling increments. |
+| `stops.size`<br>`stops.opacity`<br>`stops.roundness` | Global settings | Primitives supporting the corresponding property | Scrolling stops within the property's range. Inherited size stops outside this tool's `size_range` are dropped. |
 | `roundness` | See table above | `pen`, `line`, `arrow`, `triangle`, `rectangle`, `text` | 0 (sharp) to 1 (round). |
 | `opacity` | Alpha of `default_color` | All except `eraser` and `select` | 0.05–1. |
 | `filled` | `default_fill_shapes` | `triangle`, `rectangle`, `ellipse` | Boolean. |
